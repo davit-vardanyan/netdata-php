@@ -1,0 +1,59 @@
+{
+    "name": "davit-vardanyan/netdata-php",
+    "description": "PHP SDK for the Netdata API v3 — query metrics, nodes, alerts, contexts, and more",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "netdata",
+        "monitoring",
+        "metrics",
+        "api",
+        "sdk",
+        "php",
+        "observability",
+        "alerts",
+        "infrastructure"
+    ],
+    "authors": [
+        {
+            "name": "Davit Vardanyan",
+            "email": "davo81@gmail.com",
+            "homepage": "https://github.com/davit-vardanyan"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/davit-vardanyan/netdata-php/issues",
+        "source": "https://github.com/davit-vardanyan/netdata-php"
+    },
+    "suggest": {
+        "davit-vardanyan/netdata-laravel": "Laravel wrapper package for seamless framework integration"
+    },
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.0",
+        "psr/log": "^3.0",
+        "psr/simple-cache": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "mockery/mockery": "^1.6",
+        "phpstan/phpstan": "^1.0||^2.0",
+        "php-cs-fixer/shim": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DavitVardanyan\\Netdata\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DavitVardanyan\\Netdata\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

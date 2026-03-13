@@ -1,0 +1,29 @@
+{
+    "api": 2,
+    "contexts": {
+        "system.cpu": {
+            "family": "cpu",
+            "units": "percentage",
+            "priority": 100,
+            "first_entry": 1709540000,
+            "last_entry": 1709550000,
+            "live": true
+        },
+        "system.ram": {
+            "family": "ram",
+            "units": "MiB",
+            "priority": 200,
+            "first_entry": 1709540000,
+            "last_entry": 1709550000,
+            "live": true
+        },
+        "disk.space": {
+            "family": "disk",
+            "units": "GiB",
+            "priority": 300,
+            "first_entry": 1709540000,
+            "last_entry": 1709550000,
+            "live": true
+        }
+    }
+}

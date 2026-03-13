@@ -1,0 +1,9 @@
+{
+    "results": [
+        "system.cpu",
+        "system.ram",
+        "disk.space",
+        "net.net",
+        "anomaly_detection.anomaly_rate"
+    ]
+}

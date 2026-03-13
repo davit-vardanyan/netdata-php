@@ -1,0 +1,40 @@
+[
+    {
+        "id": "node-001-abc",
+        "name": "web-server-01",
+        "services": ["Web Log"],
+        "os": "linux",
+        "osName": "Ubuntu",
+        "osVersion": "22.04 LTS",
+        "kernelName": "Linux",
+        "kernelVersion": "5.15.0",
+        "architecture": "x86_64",
+        "cpus": 8,
+        "cpuFrequency": "2500 MHz",
+        "memory": "16 GiB",
+        "diskSpace": "100 GiB",
+        "virtualization": "kvm",
+        "container": "none",
+        "version": "v2.9.0",
+        "machineGUID": "guid-001-abc"
+    },
+    {
+        "id": "node-002-def",
+        "name": "db-server-01",
+        "services": [],
+        "os": "linux",
+        "osName": "Debian",
+        "osVersion": "12",
+        "kernelName": "Linux",
+        "kernelVersion": "6.1.0",
+        "architecture": "aarch64",
+        "cpus": 4,
+        "cpuFrequency": "unknown",
+        "memory": "8 GiB",
+        "diskSpace": "200 GiB",
+        "virtualization": "amazon",
+        "container": "none",
+        "version": "v2.8.0",
+        "machineGUID": "guid-002-def"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "name": "cpu_high_usage",
+        "chart": "system.cpu",
+        "status": "warning",
+        "value": 85.5,
+        "units": "%",
+        "info": "CPU usage is above 80%",
+        "last_status_change": 1709550000
+    },
+    {
+        "name": "disk_space_low",
+        "chart": "disk.space",
+        "status": "critical",
+        "value": 95.2,
+        "units": "%",
+        "info": "Disk space usage is above 90%",
+        "last_status_change": 1709549000
+    }
+]
